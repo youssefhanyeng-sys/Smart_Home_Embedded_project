@@ -1,0 +1,15 @@
+C:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\main.pbi: \
+  C:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\main.c \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\stdint.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\ycheck.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\yvals.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\DLib_Defaults.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\DLib_Config_Normal.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\DLib_Product.h \
+  C:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances/systick.h \
+  C:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances/relay.h \
+  C:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances/dio.h \
+  C:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances/door.h \
+  C:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances/lm35.h \
+  C:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances/bluetooth.h \
+  C:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances/app.h

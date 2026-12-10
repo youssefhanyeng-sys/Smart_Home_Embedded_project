@@ -1,0 +1,163 @@
+##IAR Ninja build file
+
+
+#Rules
+rule COMPILER_XCL
+  command = C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\common\bin\XclFileGenerator.exe $xclcommand -f "$rspfile_name"
+  description = IAR_NEW_TOOL+++COMPILER_XCL+++$in+++C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\common\bin\XclFileGenerator.exe $flags
+  rspfile = $rspfile_name
+  rspfile_content = $flags
+
+rule INDEXER
+  command = C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\common\bin\SourceIndexer.exe $flags
+  depfile = $out.dep
+  description = IAR_NEW_TOOL+++INDEXER+++$out+++C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\common\bin\SourceIndexer.exe $flags
+
+rule MAKEBROWSE
+  command = C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\common\bin\makeBrowseData.exe $flags
+  description = IAR_NEW_TOOL+++MAKEBROWSE+++$out+++C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\common\bin\makeBrowseData.exe $flags
+
+rule PDBLINK
+  command = C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\common\bin\PbdLink.exe $flags
+  description = IAR_NEW_TOOL+++PDBLINK+++$out+++C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\common\bin\PbdLink.exe $flags
+
+
+
+#Build steps
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\adc.xcl : COMPILER_XCL 
+  xclcommand = -source_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\adc.c -xcl_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\adc.xcl -macro_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\adc.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\adc.c -o C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\Obj\ --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -Ol --predef_macros C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\adc.tmp
+  rspfile_name = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\adc.xcl.rsp
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\app.xcl : COMPILER_XCL 
+  xclcommand = -source_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\app.c -xcl_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\app.xcl -macro_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\app.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\app.c -o C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\Obj\ --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -Ol --predef_macros C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\app.tmp
+  rspfile_name = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\app.xcl.rsp
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\bluetooth.xcl : COMPILER_XCL 
+  xclcommand = -source_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\bluetooth.c -xcl_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\bluetooth.xcl -macro_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\bluetooth.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\bluetooth.c -o C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\Obj\ --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -Ol --predef_macros C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\bluetooth.tmp
+  rspfile_name = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\bluetooth.xcl.rsp
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\dio.xcl : COMPILER_XCL 
+  xclcommand = -source_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\dio.c -xcl_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\dio.xcl -macro_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\dio.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\dio.c -o C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\Obj\ --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -Ol --predef_macros C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\dio.tmp
+  rspfile_name = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\dio.xcl.rsp
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\door.xcl : COMPILER_XCL 
+  xclcommand = -source_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\door.c -xcl_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\door.xcl -macro_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\door.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\door.c -o C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\Obj\ --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -Ol --predef_macros C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\door.tmp
+  rspfile_name = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\door.xcl.rsp
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\lm35.xcl : COMPILER_XCL 
+  xclcommand = -source_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\lm35.c -xcl_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\lm35.xcl -macro_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\lm35.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\lm35.c -o C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\Obj\ --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -Ol --predef_macros C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\lm35.tmp
+  rspfile_name = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\lm35.xcl.rsp
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\main.xcl : COMPILER_XCL 
+  xclcommand = -source_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\main.c -xcl_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\main.xcl -macro_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\main.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\main.c -o C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\Obj\ --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -Ol --predef_macros C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\main.tmp
+  rspfile_name = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\main.xcl.rsp
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\protocol.xcl : COMPILER_XCL 
+  xclcommand = -source_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\protocol.c -xcl_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\protocol.xcl -macro_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\protocol.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\protocol.c -o C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\Obj\ --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -Ol --predef_macros C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\protocol.tmp
+  rspfile_name = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\protocol.xcl.rsp
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\relay.xcl : COMPILER_XCL 
+  xclcommand = -source_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\relay.c -xcl_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\relay.xcl -macro_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\relay.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\relay.c -o C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\Obj\ --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -Ol --predef_macros C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\relay.tmp
+  rspfile_name = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\relay.xcl.rsp
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\startup_ewarm.xcl : COMPILER_XCL 
+  xclcommand = -source_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\startup_ewarm.c -xcl_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\startup_ewarm.xcl -macro_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\startup_ewarm.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\startup_ewarm.c -o C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\Obj\ --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -Ol --predef_macros C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\startup_ewarm.tmp
+  rspfile_name = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\startup_ewarm.xcl.rsp
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\systick.xcl : COMPILER_XCL 
+  xclcommand = -source_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\systick.c -xcl_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\systick.xcl -macro_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\systick.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\systick.c -o C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\Obj\ --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -Ol --predef_macros C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\systick.tmp
+  rspfile_name = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\systick.xcl.rsp
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\uart1.xcl : COMPILER_XCL 
+  xclcommand = -source_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\uart1.c -xcl_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\uart1.xcl -macro_file C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\uart1.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\uart1.c -o C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\Obj\ --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -Ol --predef_macros C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\uart1.tmp
+  rspfile_name = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\uart1.xcl.rsp
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\adc.pbi : INDEXER C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\adc.xcl |  $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\adc.c
+  flags = -out=C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\adc.pbi -f C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\adc.xcl
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\app.pbi : INDEXER C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\app.xcl |  $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\app.c
+  flags = -out=C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\app.pbi -f C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\app.xcl
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\bluetooth.pbi : INDEXER C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\bluetooth.xcl |  $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\bluetooth.c
+  flags = -out=C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\bluetooth.pbi -f C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\bluetooth.xcl
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\dio.pbi : INDEXER C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\dio.xcl |  $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\dio.c
+  flags = -out=C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\dio.pbi -f C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\dio.xcl
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\door.pbi : INDEXER C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\door.xcl |  $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\door.c
+  flags = -out=C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\door.pbi -f C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\door.xcl
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\lm35.pbi : INDEXER C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\lm35.xcl |  $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\lm35.c
+  flags = -out=C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\lm35.pbi -f C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\lm35.xcl
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\main.pbi : INDEXER C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\main.xcl |  $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\main.c
+  flags = -out=C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\main.pbi -f C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\main.xcl
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\protocol.pbi : INDEXER C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\protocol.xcl |  $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\protocol.c
+  flags = -out=C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\protocol.pbi -f C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\protocol.xcl
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\relay.pbi : INDEXER C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\relay.xcl |  $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\relay.c
+  flags = -out=C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\relay.pbi -f C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\relay.xcl
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\startup_ewarm.pbi : INDEXER C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\startup_ewarm.xcl |  $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\startup_ewarm.c
+  flags = -out=C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\startup_ewarm.pbi -f C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\startup_ewarm.xcl
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\systick.pbi : INDEXER C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\systick.xcl |  $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\systick.c
+  flags = -out=C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\systick.pbi -f C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\systick.xcl
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\uart1.pbi : INDEXER C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\uart1.xcl |  $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\uart1.c
+  flags = -out=C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\uart1.pbi -f C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\uart1.xcl
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\Home_Appliances.pbw : MAKEBROWSE C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\Home_Appliances.pbd
+  flags = C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\Home_Appliances.pbd -output C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\Home_Appliances.pbw
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\Home_Appliances_part0.pbi : PDBLINK C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\adc.pbi |  $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\app.pbi $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\bluetooth.pbi
+  flags = -M C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\Home_Appliances_part0.pbi C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\adc.pbi C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\app.pbi C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\bluetooth.pbi
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\Home_Appliances_part1.pbi : PDBLINK C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\dio.pbi |  $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\door.pbi $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\lm35.pbi
+  flags = -M C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\Home_Appliances_part1.pbi C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\dio.pbi C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\door.pbi C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\lm35.pbi
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\Home_Appliances_part2.pbi : PDBLINK C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\main.pbi |  $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\protocol.pbi $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\relay.pbi
+  flags = -M C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\Home_Appliances_part2.pbi C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\main.pbi C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\protocol.pbi C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\relay.pbi
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\Home_Appliances_part3.pbi : PDBLINK C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\startup_ewarm.pbi |  $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\systick.pbi $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\uart1.pbi
+  flags = -M C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\Home_Appliances_part3.pbi C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\startup_ewarm.pbi C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\systick.pbi C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\uart1.pbi
+
+build C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\Home_Appliances.pbd : PDBLINK C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\Home_Appliances_part0.pbi |  $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\Home_Appliances_part1.pbi $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\Home_Appliances_part2.pbi $
+C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\Home_Appliances_part3.pbi
+  flags = -M C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\Home_Appliances.pbd C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\Home_Appliances_part0.pbi C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\Home_Appliances_part1.pbi C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\Home_Appliances_part2.pbi C$:\Users\loq\Downloads\Home_Appliances_IAR_Ready\Home_Appliances\Debug\BrowseInfo\Home_Appliances_part3.pbi
+
